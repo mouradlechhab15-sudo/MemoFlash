@@ -262,3 +262,8 @@ MemoFlash est une application qui facilite l'organisation des révisions et perm
 
 
 
+
+### Schéma détaillé de l'architecture
+
+![Architecture technique détaillée de MemoFlash](./images/architecture-technique.png)
+
